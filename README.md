@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-PromptArmor (YC W24) is an LLM application security platform that detects and blocks enterprise-grade threats - indirect prompt injection, data exfiltration, phishing, and system manipulation - in production AI applications. A real-time detection API analyzes LLM inputs and outputs against a continuously updated set of threat detectors before a completion is acted on, returning a fast verdict (for example containsInjection) so applications can block or allow content.
+PromptArmor (YC W24) provides an AI risk intelligence platform that protects enterprises from advanced prompt injection, data exfiltration, phishing, and system manipulation threats in large language model applications. The service offers real‑time analysis of both inputs and outputs, leveraging continuously updated threat detectors to deliver fast verdicts such as "containsInjection" that enable applications to automatically block or allow content. By monitoring AI interactions across vendors, PromptArmor helps organizations maintain compliance, reduce third‑party risk, and stay ahead of emerging AI‑driven attack vectors, delivering actionable insights and adaptive protection for production AI workloads.
 
 **Areas:** Artificial Intelligence · LLM · Security · Prompt Injection · Threat Detection
 
@@ -85,7 +85,22 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Prompt Armor Agentic Access](https://apis.io/agentic-access/prompt-armor/prompt-armor-agentic-access/)
+- [PromptArmor Agentic Access](https://apis.io/agentic-access/prompt-armor/prompt-armor-agentic-access/)
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [AnalyzeRequest](https://apis.io/schemas/prompt-armor/prompt-armor-analyze-request/)
+- [AnalyzeResponse](https://apis.io/schemas/prompt-armor/prompt-armor-analyze-response/)
+- [CheckContentRequest](https://apis.io/schemas/prompt-armor/prompt-armor-check-content-request/)
+- [CheckContentResponse](https://apis.io/schemas/prompt-armor/prompt-armor-check-content-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Prompt Armor Context](https://apis.io/jsonld/prompt-armor/prompt-armor-context/)
 
 #### Collections (3)
 
@@ -95,31 +110,37 @@ Postman and Open Collection request collections.
 - [PromptArmor Analyze API](https://apis.io/collections/prompt-armor/open-prompt-armor-analyze-api/)
 - [PromptArmor Analyze Content Check API](https://apis.io/collections/prompt-armor/open-prompt-armor-content-check-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [PromptArmor API Rules](https://apis.io/rules/prompt-armor/prompt-armor-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Prompt Armor Authentication](https://apis.io/security/prompt-armor/prompt-armor-authentication/)
-- [Prompt Armor Domain Security](https://apis.io/security/prompt-armor/prompt-armor-domain-security/)
-- [Prompt Armor Vulnerability Disclosure](https://apis.io/security/prompt-armor/prompt-armor-vulnerability-disclosure/)
+- [PromptArmor Authentication](https://apis.io/security/prompt-armor/prompt-armor-authentication/)
+- [PromptArmor Domain Security](https://apis.io/security/prompt-armor/prompt-armor-domain-security/)
+- [PromptArmor Vulnerability Disclosure](https://apis.io/security/prompt-armor/prompt-armor-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Prompt Armor Plans Pricing](https://apis.io/plans/prompt-armor/prompt-armor-plans-pricing/)
+- [PromptArmor Plans Pricing](https://apis.io/plans/prompt-armor/prompt-armor-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Prompt Armor Rate Limits](https://apis.io/rate-limits/prompt-armor/prompt-armor-rate-limits/)
+- [PromptArmor Rate Limits](https://apis.io/rate-limits/prompt-armor/prompt-armor-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Prompt Armor Finops](https://apis.io/finops/prompt-armor/prompt-armor-finops/)
+- [PromptArmor Finops](https://apis.io/finops/prompt-armor/prompt-armor-finops/)
 
 ## Where to find this API
 
@@ -127,22 +148,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.promptarmor.com/)
 - [Documentation](https://promptarmor.readme.io/)
+- [API reference](https://www.promptarmor.com/connectors/swagger)
 - [Pricing](https://www.promptarmor.com/pricing)
+- [Security](https://www.promptarmor.com/security)
+- [Privacy policy](https://www.promptarmor.com/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 29.9** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 33.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 50.2 |
-| Contract governance | 0.0 |
-| Operational transparency | 5.3 |
+| Discoverability | 73.2 |
+| Contract quality | 54.7 |
+| Contract governance | 13.6 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 21.4 |
-| Access clarity | 31.6 |
+| Access clarity | 25.5 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 19.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -165,6 +189,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 16.4** — Horizontal (data, software, accessibility, platform)
 
